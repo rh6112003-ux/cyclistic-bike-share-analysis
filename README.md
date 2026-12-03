@@ -4,7 +4,7 @@
 
 📊 **[Interactive Tableau Dashboard](https://public.tableau.com/app/profile/raul.hernandez.reyes/viz/CyclisticBikeShareAnalysis_17963185944210/CyclisticDashboard)** · 📁 **[Dataset on Kaggle](https://www.kaggle.com/datasets/raulhernandezz/google-capstone-project)** · 💻 **[SQL Queries](sql/cyclistic_analysis.sql)**
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard.png.)
 
 ---
 
